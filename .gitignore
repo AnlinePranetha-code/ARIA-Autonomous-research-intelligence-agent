@@ -4,4 +4,4 @@ __pycache__/
 *.pyc
 .env
 data/
-.streamlit/secrets.toml
+.streamlit/secrets.tomlreports/
