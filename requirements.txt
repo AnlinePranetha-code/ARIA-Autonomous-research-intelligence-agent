@@ -1,0 +1,11 @@
+
+streamlit
+google-genai
+pymupdf
+sentence-transformers
+chromadb
+rank-bm25
+numpy
+python-dotenv
+reportlab
+pydantic
